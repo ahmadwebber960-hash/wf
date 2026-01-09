@@ -1,0 +1,152 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* PAGE BACKGROUND */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  max-width: 1000px;
+  background: #ffffff;
+  border-collapse: collapse;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.8s ease;
+}
+
+/* CAPTION */
+caption {
+  padding: 18px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #203a43;
+  background: #ffffff;
+}
+
+/* HEADER */
+thead th {
+  background: linear-gradient(135deg, #203a43, #2c5364);
+  color: #ffffff;
+  padding: 14px;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* BODY CELLS */
+tbody th,
+tbody td {
+  padding: 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+/* COURSE CODE STYLE */
+tbody th {
+  font-weight: 700;
+  color: #203a43;
+  white-space: nowrap;
+}
+
+/* ROW HOVER */
+tbody tr:hover {
+  background-color: rgba(44, 83, 100, 0.08);
+  transition: background 0.3s ease;
+}
+
+/* FOOTER */
+tfoot th,
+tfoot td {
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  background: #f4f6f8;
+}
+
+/* TIMETABLE LINK */
+tfoot a {
+  color: #2c5364;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+tfoot a:hover {
+  text-decoration: underline;
+}
+
+/* FADE ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  table {
+    font-size: 13px;
+  }
+
+  caption {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  thead {
+    display: none;
+  }
+
+  table,
+  tbody,
+  tr,
+  td,
+  th,
+  tfoot {
+    display: block;
+    width: 100%;
+  }
+
+  tr {
+    margin-bottom: 15px;
+  }
+
+  tbody td,
+  tbody th,
+  tfoot td,
+  tfoot th {
+    padding: 10px;
+    text-align: right;
+    position: relative;
+  }
+
+  tbody td::before,
+  tbody th::before,
+  tfoot td::before,
+  tfoot th::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    font-weight: 600;
+    color: #555;
+    text-align: left;
+  }
+}

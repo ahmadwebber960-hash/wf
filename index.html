@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 1</title>
+    <link rel="stylesheet" href="index.css">
+    <script>
+  function goNext(e) {
+    e.preventDefault(); // ⛔ stop refresh
+
+    // if we are here, validation PASSED
+    window.location.href = "step2.html";
+  }
+</script>
+<marquee behavior="scroll" direction="left" scrollamount="5">
+  Welcome to our Multi-Step Registration Form! Please fill in all the fields carefully to ensure your registration is successful. Make sure your email is valid, your password meets the required length, and you select the correct department. Remember, if you choose Computer Science, you will be redirected to the Computer Science page, otherwise to the FAMS page. Enjoy a smooth registration experience and thank you for using our service!
+</marquee>
+</head>
+<body>
+  <section class="about">
+  <h3>About Me</h3>
+  <p>
+    I am a Ahmad, a passionate student with a growing interest in technology and software development.
+    This project was created as part of my learning journey in web development, focusing on
+    form validation, multi-step user interaction, and clean user experience.
+    I enjoy learning new technologies, improving my problem-solving skills, and building
+    practical projects that reflect real-world applications.
+  </p>
+</section>
+<hr>
+<form onsubmit="goNext(event)">
+  <fieldset class="steps">
+    <legend class="goNext">Step 1</legend>
+
+    <label>Full Name:</label><br>
+    <input type="text" id="fname" placeholder="Enter your Full name" required><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" id="pwd" placeholder="Enter your Password" minlength="7" maxlength="14" required><br>
+    <small id="pwdMsg"></small><br>
+
+    <label>Email:</label><br>
+    <input type="email" id="email" placeholder="Enter your Email" required><br><br>
+
+    <button type="submit" class="btn">Submit</button>
+  </fieldset>
+</form>
+</body>
+</html>

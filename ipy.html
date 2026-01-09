@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 2</title>
+    <link rel="stylesheet" href="ipy.css">
+</head>
+<body>
+    <form id="step2Form">
+        <p>Select Gender:</p>
+        <input type="radio" name="gender" id="male" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="female" required>
+        <label for="female">Female</label><br><br>
+
+        <label for="department">Department:</label><br>
+        <select id="department" required>
+            <option value="">--Select Department--</option>
+            <option value="mls">Medical Lab Science</option>
+            <option value="cs">Computer Science</option>
+            <option value="radiography">Radiography</option>
+            <option value="nursing">Nursing</option>
+        </select><br><br>
+        <button type="submit">Go</button>
+    </form>
+
+<script>
+    document.getElementById("step2Form").addEventListener("submit", function(e) {
+        e.preventDefault(); // Stop page refresh
+
+        const genderSelected = document.querySelector('input[name="gender"]:checked');
+        const department = document.getElementById("department").value;
+
+        // Validate gender
+        if (!genderSelected) {
+            alert("Please select your gender");
+            return;
+        }
+
+        // Validate department
+        if (!department) {
+            alert("Please select your department");
+            return;
+        }
+
+        // Conditional navigation
+        if (department === "cs") {
+            // Computer Science → compSci.html
+            window.location.href = "compsci.html";
+        } else {
+            // All other departments → fams.html
+            window.location.href = "fams.html";
+        }
+    });
+</script>
+</body>
+</html>
+        
+           
+           
+           
+           
+           
+           

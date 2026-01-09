@@ -1,0 +1,55 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* PAGE BACKGROUND */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* TABLE CONTAINER */
+table {
+  width: 100%;
+  max-width: 850px;
+  background: #ffffff;
+  border-collapse: collapse;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.8s ease;
+}
+
+/* CAPTION */
+caption {
+  caption-side: top;
+  padding: 18px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #203a43;
+  background: #ffffff;
+}
+
+/* HEADER */
+thead th {
+  background: linear-gradient(135deg, #203a43, #2c5364);
+  color: #ffffff;
+  text-align: left;
+  padding: 14px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+/* BODY CELLS */
+tbody th,
+tbody td {
+  padding: 14px;
+  fo
